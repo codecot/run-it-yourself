@@ -1,0 +1,5 @@
+40 points: 30 for fitting, 10 held out
+degree  1  train 0.278  held-out 0.167
+degree  3  train 0.109  held-out 0.135
+degree  9  train 0.086  held-out 0.195
+degree 15  train 0.075  held-out 1.917

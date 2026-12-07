@@ -1,0 +1,4 @@
+nudge size h = 1e-06
+prediction 1.70  loss 0.0900
+chain rule  dloss/dw = -1.8000
+nudge test  dloss/dw = -1.8000

@@ -1,0 +1,30 @@
+{
+ "device": "NVIDIA GeForce RTX 3060",
+ "train_seconds": 15.2,
+ "epochs_run": 12,
+ "params": 3489,
+ "train_samples": 612000,
+ "test_samples": 135000,
+ "ewma_lambda_tuned": 0.94,
+ "peak_vram_mb": 8361,
+ "models": {
+  "constant_vol": {
+   "qlike": 1.2305,
+   "rmse_vol_vs_truth": 0.4035,
+   "var99_exception_rate_pct": 0.952,
+   "assets_with_10plus_exceptions": 27
+  },
+  "ewma_0.94": {
+   "qlike": 1.0734,
+   "rmse_vol_vs_truth": 0.247,
+   "var99_exception_rate_pct": 0.973,
+   "assets_with_10plus_exceptions": 1
+  },
+  "neural_net": {
+   "qlike": 1.0065,
+   "rmse_vol_vs_truth": 0.1417,
+   "var99_exception_rate_pct": 0.947,
+   "assets_with_10plus_exceptions": 4
+  }
+ }
+}

@@ -1,0 +1,4 @@
+15 events, 14 pairs, 3000 gradient steps
+after 'proposed': {'approved': 0.5, 'blocked': 0.17, 'fill': 0.0, 'proposed': 0.0, 'rejected': 0.33}
+trained          : {'approved': 0.5, 'blocked': 0.17, 'fill': 0.0, 'proposed': 0.0, 'rejected': 0.33}
+loss by counting 0.4335   loss by training 0.4347

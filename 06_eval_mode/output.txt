@@ -1,0 +1,2 @@
+train mode: calm batch -1.458  wild batch +0.237
+eval mode : calm batch -0.077  wild batch -0.077

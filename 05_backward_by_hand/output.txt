@@ -1,0 +1,4 @@
+4 rows, 3 classes
+autograd row 0: [-0.0388, 0.0337, 0.0051]
+by hand  row 0: [-0.0388, 0.0337, 0.0051]
+max difference: 1.4e-17

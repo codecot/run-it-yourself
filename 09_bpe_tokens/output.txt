@@ -1,0 +1,8 @@
+start: 46 tokens (one per byte)
+merge 1:   b'a' +   b'c' -> 256  (4x)  now 42 tokens
+merge 2:    256 +   b'm' -> 257  (4x)  now 38 tokens
+merge 3:    257 +   b'e' -> 258  (4x)  now 34 tokens
+merge 4:    258 +   b' ' -> 259  (4x)  now 30 tokens
+merge 5:   b'b' +   b'u' -> 260  (3x)  now 27 tokens
+'price': 5 letters, 5 bytes
+'ціна': 4 letters, 8 bytes
